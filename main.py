@@ -3,6 +3,8 @@ import os
   
 BOT_TOKEN = os.environ["BOT_TOKEN"]
 
+print(f"DEBUG: token length = {len(BOT_TOKEN)}, value = {repr(BOT_TOKEN)}")
+
 
 bot = telebot.TeleBot(BOT_TOKEN)
 
